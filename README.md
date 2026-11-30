@@ -1,3 +1,5 @@
+##Alunos: MuriLo Gomes Morgado, Pedro Henrique Câmara, Saymon Trevisan
+
 ## Arquivos
 
 Os arquivos base do banco de dados [Google Drive do Projeto](https://drive.google.com/drive/folders/1G-m2BnLk3mtyv06tDmo52uQ_zmWfeWLe?usp=sharing)
